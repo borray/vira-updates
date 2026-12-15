@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Vira</title>
+    <item>
+      <title>Vira 0.4.0 (118)</title>
+      <pubDate>Tue, 15 Dec 2026 13:53:40 +0000</pubDate>
+      <sparkle:version>118</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Vira 0.4.0 «Menta», сборка 118</h3>
+<ul>
+<li><b>Нарисовано от руки</b>. Новый вид Vira: рисованные иконки, штриховка и пометки на полях. Линии оживают, только когда с элементом что-то происходит.</li>
+<li><b>Банка с монетками</b>. На «Сегодня» появился рабочий стол. Каждая оплата падает в банку монеткой, на этикетке сумма за месяц.</li>
+<li><b>Пиши как в заметках</b>. Поле внизу «Сегодня» понимает «север оплатил 90к», «миронов 3 ч правки», «расход хостинг 1200». Ошибся? Жми «отменить».</li>
+<li><b>Дела и кот</b>. Дела отмечаются рисованным кружком и зачёркиваются. Кот внизу считает, сколько сделано сегодня.</li>
+<li><b>Облачко синхронизации</b>. Облачко внизу боковой панели шевелится, пока идёт синхронизация. Наведи на него, чтобы увидеть статус.</li>
+<li><b>Меню «Заказ» и сочетания клавиш</b>. В строке меню новый пункт «Заказ»: новый заказ ⌘N, оплата ⇧⌘P, счёт ⌘I, сдать ⌘↩. Разделы переключаются ⌘1–⌘5, панель «Дела» ⌥⌘0.</li>
+<li><b>Свои меню и настройки</b>. Меню по правому клику и окно настроек теперь в стиле Vira. В настройках появились «Основное» и «О Vira».</li>
+<li><b>История изменений</b>. Все изменения по версиям лежат в «Справка → История изменений». «Что нового в Vira» там же показывает эту экскурсию заново.</li>
+</ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/borray/vira-updates/main/Vira-0.4.0-09c252e.dmg" type="application/octet-stream" sparkle:edSignature="BzUe2E7yFbZRhAXvABfOOxncEr/MPoNnuN2ssOCTcmP1RRKkapKoX4OdhbLBUyLpS+EOkHXr7WWLJFkoM70KCA==" length="7374444" />
+    </item>
+  </channel>
+</rss>
